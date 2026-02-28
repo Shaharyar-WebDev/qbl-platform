@@ -2,7 +2,6 @@
 
 namespace App\Providers;
 
-use config;
 use Illuminate\Filesystem\FilesystemAdapter;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\ServiceProvider;

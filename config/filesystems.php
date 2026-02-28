@@ -69,6 +69,12 @@ return [
             'region' => env('BUNNYCDN_REGION', \PlatformCommunity\Flysystem\BunnyCDN\BunnyCDNRegion::FALKENSTEIN),
         ],
 
+        'bunny_stream' => [
+            'driver' => 'bunny_stream',
+            'hostname' => env('BUNNY_STREAM_HOSTNAME'),
+            'library_id' => env('BUNNY_STREAM_LIBRARY_ID'),
+            'api_key' => env('BUNNY_STREAM_API_KEY'),
+        ],
     ],
 
     /*

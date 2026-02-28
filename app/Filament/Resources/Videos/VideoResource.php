@@ -51,7 +51,7 @@ class VideoResource extends Resource
         return [
             'index' => ListVideos::route('/'),
             'create' => CreateVideo::route('/create'),
-            'view' => ViewVideo::route('/{record}'),
+            // 'view' => ViewVideo::route('/{record}'),
             'edit' => EditVideo::route('/{record}/edit'),
         ];
     }
